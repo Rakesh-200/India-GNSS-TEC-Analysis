@@ -1,0 +1,4650 @@
+[
+    {
+        "station": "ABOHAR",
+        "code": "ABOH",
+        "latitude": 30.1586876,
+        "longitude": 74.1844663,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AGARTALA",
+        "code": "AGAR",
+        "latitude": 23.8256541,
+        "longitude": 91.3129968,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AIZAWL",
+        "code": "AIZA",
+        "latitude": 23.7309998,
+        "longitude": 92.6950472,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AJAYGARH",
+        "code": "AJAU",
+        "latitude": 24.9104797,
+        "longitude": 80.2516946,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AKBARPUR",
+        "code": "AKBA",
+        "latitude": 26.4468932,
+        "longitude": 82.5597874,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ALIGARH",
+        "code": "ALGR",
+        "latitude": 27.8950078,
+        "longitude": 78.0615292,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ALIGANJ",
+        "code": "ALIG",
+        "latitude": 27.5000372,
+        "longitude": 79.162363,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ALIRAJPUR",
+        "code": "ALIR",
+        "latitude": 22.3172198,
+        "longitude": 74.3575208,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ALLAPALLY",
+        "code": "ALLA",
+        "latitude": 17.8297109,
+        "longitude": 80.4740277,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ALMORA",
+        "code": "ALMO",
+        "latitude": 29.6053833,
+        "longitude": 79.6443104,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMANGANI",
+        "code": "AMAN",
+        "latitude": 24.4150958,
+        "longitude": 80.0332412,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMARSAGAR",
+        "code": "AMAR",
+        "latitude": 26.9285055,
+        "longitude": 70.8778035,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMBASSA",
+        "code": "AMBA",
+        "latitude": 23.911712,
+        "longitude": 91.8884776,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMBIKAPUR",
+        "code": "AMBI",
+        "latitude": 23.113538,
+        "longitude": 83.183845,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMBUNA",
+        "code": "AMBU",
+        "latitude": 31.6859466,
+        "longitude": 76.1234374,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMETH",
+        "code": "AMET",
+        "latitude": 25.3075351,
+        "longitude": 73.9158478,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMGURI",
+        "code": "AMGU",
+        "latitude": 26.8052279,
+        "longitude": 94.5342957,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMPATI",
+        "code": "AMPA",
+        "latitude": 25.4602435,
+        "longitude": 89.9266916,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMRABAD",
+        "code": "AMRB",
+        "latitude": 16.3752263,
+        "longitude": 78.8300523,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMRITSAR",
+        "code": "AMRI",
+        "latitude": 31.6455563,
+        "longitude": 74.8563141,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AMTEKA",
+        "code": "AMTE",
+        "latitude": 26.7338087,
+        "longitude": 90.5351134,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ANADPURSAHIB",
+        "code": "ANAD",
+        "latitude": 31.2421343,
+        "longitude": 76.488302,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ANDOLEMEDAK",
+        "code": "ANDM",
+        "latitude": 17.835152,
+        "longitude": 78.0724382,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ANKODIYA",
+        "code": "ANKD",
+        "latitude": 22.328674,
+        "longitude": 73.114808,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ANNAPUREDDYPALLY",
+        "code": "ANNA",
+        "latitude": 17.3676778,
+        "longitude": 80.7767525,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ANUPPUR",
+        "code": "ANPR",
+        "latitude": 23.1384165,
+        "longitude": 81.699098,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ANUPSHAHAR",
+        "code": "ANUP",
+        "latitude": 28.3537229,
+        "longitude": 78.2700997,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ARADONGA",
+        "code": "ARAD",
+        "latitude": 25.8419457,
+        "longitude": 91.1717077,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ARAIN",
+        "code": "ARAI",
+        "latitude": 26.4462553,
+        "longitude": 75.0329578,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ARARIA",
+        "code": "ARAR",
+        "latitude": 26.1215043,
+        "longitude": 87.4524843,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ARON",
+        "code": "ARON",
+        "latitude": 24.380689,
+        "longitude": 77.4077292,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ASHOKENAGAR",
+        "code": "ASHO",
+        "latitude": 22.8327965,
+        "longitude": 88.6197873,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ASHTA",
+        "code": "ASHT",
+        "latitude": 23.0115562,
+        "longitude": 76.7231494,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ASIFABAD",
+        "code": "ASIF",
+        "latitude": 19.3645771,
+        "longitude": 79.2836232,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AURAIYA",
+        "code": "AURA",
+        "latitude": 26.5453075,
+        "longitude": 79.5541065,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "AWANTIPORA",
+        "code": "AWAN",
+        "latitude": 33.9094512,
+        "longitude": 75.0322758,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAANA",
+        "code": "BAAN",
+        "latitude": 27.2825698,
+        "longitude": 92.8506206,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BABAI",
+        "code": "BABA",
+        "latitude": 22.7033427,
+        "longitude": 77.9437502,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BACHHRAWAN",
+        "code": "BACH",
+        "latitude": 26.4840175,
+        "longitude": 81.0987774,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BADAGAON",
+        "code": "BADA",
+        "latitude": 24.5762636,
+        "longitude": 79.0045523,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BADOD",
+        "code": "BADO",
+        "latitude": 23.7936972,
+        "longitude": 75.8070197,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BADUADA",
+        "code": "BADU",
+        "latitude": 25.4952913,
+        "longitude": 76.6546844,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAGAHA",
+        "code": "BAGA",
+        "latitude": 27.1084278,
+        "longitude": 84.0764123,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAGHMARA",
+        "code": "BAGH",
+        "latitude": 25.212984,
+        "longitude": 90.6413729,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAIHAR",
+        "code": "BAIH",
+        "latitude": 22.1039234,
+        "longitude": 80.5499145,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAIJNATH",
+        "code": "BAIJ",
+        "latitude": 29.9052528,
+        "longitude": 79.6289193,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAJAG",
+        "code": "BAJA",
+        "latitude": 22.661606,
+        "longitude": 81.3499774,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAKSA",
+        "code": "BAKS",
+        "latitude": 26.6536125,
+        "longitude": 91.3406599,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BALESAR",
+        "code": "BALE",
+        "latitude": 26.3614224,
+        "longitude": 72.5157793,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BALOD",
+        "code": "BALO",
+        "latitude": 20.7048061,
+        "longitude": 81.2295574,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BALRAMPUR",
+        "code": "BALR",
+        "latitude": 27.4110428,
+        "longitude": 82.1922418,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAMNOR",
+        "code": "BAMN",
+        "latitude": 25.3081729,
+        "longitude": 71.3200076,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAMORI",
+        "code": "BAMO",
+        "latitude": 24.849325,
+        "longitude": 77.1372569,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BANABITI",
+        "code": "BANA",
+        "latitude": 24.0542056,
+        "longitude": 91.5794934,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BANDA",
+        "code": "BAND",
+        "latitude": 25.4805361,
+        "longitude": 80.3331308,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BANKHEDI",
+        "code": "BANK",
+        "latitude": 22.7728902,
+        "longitude": 78.5352809,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BANSWARA",
+        "code": "BANS",
+        "latitude": 23.55441,
+        "longitude": 74.4396617,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BARA",
+        "code": "BARA",
+        "latitude": 25.2525119,
+        "longitude": 81.7159823,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BARHI",
+        "code": "BARH",
+        "latitude": 23.8999084,
+        "longitude": 80.7982912,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BARPETA",
+        "code": "BARP",
+        "latitude": 26.3279281,
+        "longitude": 91.0031258,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BARAUT",
+        "code": "BART",
+        "latitude": 29.0967295,
+        "longitude": 77.255461,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BASAR",
+        "code": "BASA",
+        "latitude": 27.9794567,
+        "longitude": 94.6894168,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BASNA",
+        "code": "BASN",
+        "latitude": 21.2754085,
+        "longitude": 82.8143063,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BADWAHA",
+        "code": "BDWH",
+        "latitude": 22.2730537,
+        "longitude": 76.0270469,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BEERPUR",
+        "code": "BEER",
+        "latitude": 26.1487364,
+        "longitude": 77.1634614,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BEHROR",
+        "code": "BEHR",
+        "latitude": 27.8732261,
+        "longitude": 76.2918508,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BEJJUR",
+        "code": "BEJJ",
+        "latitude": 19.3429072,
+        "longitude": 79.8626517,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BELA",
+        "code": "BELA",
+        "latitude": 19.7183219,
+        "longitude": 78.7710978,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BAGRU",
+        "code": "BGRU",
+        "latitude": 26.8031483,
+        "longitude": 75.5438183,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHABUA",
+        "code": "BHAB",
+        "latitude": 25.0476097,
+        "longitude": 83.6136794,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHAGWANPURA",
+        "code": "BHAG",
+        "latitude": 21.6219263,
+        "longitude": 75.5927465,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHAKHASAR",
+        "code": "BHAK",
+        "latitude": 24.7663461,
+        "longitude": 71.1193352,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHATWARI",
+        "code": "BHAT",
+        "latitude": 30.8042892,
+        "longitude": 78.6206661,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHIMPUR",
+        "code": "BHIM",
+        "latitude": 21.9305502,
+        "longitude": 77.5621151,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHINDNAGAR",
+        "code": "BHIN",
+        "latitude": 26.5626664,
+        "longitude": 78.8041396,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHIWANI",
+        "code": "BHIW",
+        "latitude": 28.8170919,
+        "longitude": 76.1362593,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHAGYANAGARA",
+        "code": "BHNR",
+        "latitude": 15.3512482,
+        "longitude": 76.1586126,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHATINDA",
+        "code": "BHTD",
+        "latitude": 30.2384066,
+        "longitude": 74.9349916,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHATAPARA",
+        "code": "BHTP",
+        "latitude": 21.7294694,
+        "longitude": 81.963698,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHETASI VANTO",
+        "code": "BHTS",
+        "latitude": 22.434985,
+        "longitude": 73.043697,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHUNA",
+        "code": "BHUN",
+        "latitude": 29.5384358,
+        "longitude": 75.7076767,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BICHUA",
+        "code": "BICH",
+        "latitude": 21.8167277,
+        "longitude": 79.0327035,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIHARSHARIF",
+        "code": "BIHA",
+        "latitude": 25.1685422,
+        "longitude": 85.5173015,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIHUBOR",
+        "code": "BIHU",
+        "latitude": 26.8331396,
+        "longitude": 94.8043795,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIJAWAR",
+        "code": "BIJA",
+        "latitude": 24.6392602,
+        "longitude": 79.4984167,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIKANER",
+        "code": "BIKA",
+        "latitude": 28.0561926,
+        "longitude": 73.2792271,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIKENDRI",
+        "code": "BIKE",
+        "latitude": 28.1855231,
+        "longitude": 72.4367501,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BILASPUR",
+        "code": "BILA",
+        "latitude": 28.8839533,
+        "longitude": 79.2595921,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BILGRAM",
+        "code": "BILG",
+        "latitude": 27.1879529,
+        "longitude": 80.0441674,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BILKHAWTHLIR",
+        "code": "BILK",
+        "latitude": 24.3364323,
+        "longitude": 92.7158188,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIRAUL",
+        "code": "BIRA",
+        "latitude": 25.9423337,
+        "longitude": 86.2525002,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIRPUR",
+        "code": "BIRP",
+        "latitude": 26.4966887,
+        "longitude": 87.0145703,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIJAPUR",
+        "code": "BJPR",
+        "latitude": 18.8025976,
+        "longitude": 80.8061059,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIKAMPUR",
+        "code": "BKPR",
+        "latitude": 27.7450513,
+        "longitude": 72.1468903,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BIKARNI",
+        "code": "BKRN",
+        "latitude": 24.5318241,
+        "longitude": 73.1817215,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BILASPURCG",
+        "code": "BLCG",
+        "latitude": 22.0916839,
+        "longitude": 82.1749257,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BANKA",
+        "code": "BNKA",
+        "latitude": 24.8927007,
+        "longitude": 86.9116603,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BANDAMP",
+        "code": "BNMP",
+        "latitude": 24.0450996,
+        "longitude": 78.9559944,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BODLA",
+        "code": "BODL",
+        "latitude": 22.1607161,
+        "longitude": 81.2248794,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BOGADI",
+        "code": "BOGA",
+        "latitude": 12.2914459,
+        "longitude": 76.5907609,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BORLENGRI",
+        "code": "BORL",
+        "latitude": 25.9155413,
+        "longitude": 93.6992305,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BARAMATI",
+        "code": "BRAM",
+        "latitude": 18.1463621,
+        "longitude": 74.5791489,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BARNALA",
+        "code": "BRLA",
+        "latitude": 30.4203772,
+        "longitude": 75.3819499,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BHARUNDI",
+        "code": "BRND",
+        "latitude": 21.356584,
+        "longitude": 72.861772,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BUDSU",
+        "code": "BUDS",
+        "latitude": 27.1380577,
+        "longitude": 74.7358061,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BULDHANA",
+        "code": "BULD",
+        "latitude": 20.531959,
+        "longitude": 76.1898736,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BURHANPURNAGAR",
+        "code": "BURH",
+        "latitude": 21.3058058,
+        "longitude": 76.2062592,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BUXAR",
+        "code": "BUXA",
+        "latitude": 25.55986,
+        "longitude": 83.9625578,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHANDAWAL",
+        "code": "CDWL",
+        "latitude": 25.9994437,
+        "longitude": 73.8411547,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHAKIA",
+        "code": "CHAK",
+        "latitude": 26.4148479,
+        "longitude": 85.0516593,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHAMBA",
+        "code": "CHAM",
+        "latitude": 32.560926,
+        "longitude": 76.1270362,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHANDAUSI",
+        "code": "CHAN",
+        "latitude": 28.4595079,
+        "longitude": 78.795037,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHARLA",
+        "code": "CHAR",
+        "latitude": 18.0774774,
+        "longitude": 80.8317094,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHAU",
+        "code": "CHAU",
+        "latitude": 27.4502552,
+        "longitude": 73.8265937,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHANCHODA",
+        "code": "CHCH",
+        "latitude": 24.1809306,
+        "longitude": 77.0060695,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHANDIGARH",
+        "code": "CHDG",
+        "latitude": 30.714201,
+        "longitude": 76.7783424,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHANDAN",
+        "code": "CHDN",
+        "latitude": 26.9918215,
+        "longitude": 71.3023158,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHERRAPUNJI",
+        "code": "CHER",
+        "latitude": 25.2685746,
+        "longitude": 91.7353701,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHETHEBA",
+        "code": "CHET",
+        "latitude": 25.6651998,
+        "longitude": 94.2569126,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHANGLANG",
+        "code": "CHGL",
+        "latitude": 27.1370731,
+        "longitude": 95.7415661,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHIBRAMAU",
+        "code": "CHIB",
+        "latitude": 27.1396015,
+        "longitude": 79.4993034,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHINTHAPALLY",
+        "code": "CHIN",
+        "latitude": 16.8066522,
+        "longitude": 78.8233298,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHIPPABAROD",
+        "code": "CHIP",
+        "latitude": 24.6482973,
+        "longitude": 76.7157494,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHITTORGARH",
+        "code": "CHIT",
+        "latitude": 24.8785881,
+        "longitude": 74.6081313,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHAKPIKARONG",
+        "code": "CHKP",
+        "latitude": 24.2062344,
+        "longitude": 93.9042967,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHITTAKAPAR",
+        "code": "CHKR",
+        "latitude": 25.9374078,
+        "longitude": 71.5883914,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHINGAI",
+        "code": "CHNG",
+        "latitude": 25.3119004,
+        "longitude": 94.5074314,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHINNACHINTAKUNTA",
+        "code": "CHNN",
+        "latitude": 16.451993,
+        "longitude": 77.8090734,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHAPAKHOWA",
+        "code": "CHPK",
+        "latitude": 27.9118264,
+        "longitude": 95.7688145,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHAUPAL",
+        "code": "CHPL",
+        "latitude": 30.9458417,
+        "longitude": 77.6014112,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHAPAR",
+        "code": "CHPR",
+        "latitude": 26.2756081,
+        "longitude": 90.4454002,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHARAIDEO",
+        "code": "CHRD",
+        "latitude": 27.0290613,
+        "longitude": 95.0268666,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHARE",
+        "code": "CHRE",
+        "latitude": 26.3026599,
+        "longitude": 94.6155547,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHIRMIRI",
+        "code": "CHRM",
+        "latitude": 23.173777,
+        "longitude": 82.373281,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHITRAKOOTDHAM",
+        "code": "CHTR",
+        "latitude": 25.1862074,
+        "longitude": 80.9125454,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "CHIKHLI",
+        "code": "CKHL",
+        "latitude": 20.691643,
+        "longitude": 73.062268,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DALOD",
+        "code": "DALO",
+        "latitude": 23.9409837,
+        "longitude": 75.1023892,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DANGRI",
+        "code": "DANG",
+        "latitude": 26.5461773,
+        "longitude": 71.3846333,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DAPORIJO",
+        "code": "DAPO",
+        "latitude": 27.9911032,
+        "longitude": 94.2184859,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DASDA",
+        "code": "DASD",
+        "latitude": 23.9462651,
+        "longitude": 92.2081165,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DAUDNAGAR",
+        "code": "DAUD",
+        "latitude": 25.0347642,
+        "longitude": 84.3997679,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DAUSA",
+        "code": "DAUS",
+        "latitude": 26.8962691,
+        "longitude": 76.3363025,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DEGANAGAON",
+        "code": "DEGA",
+        "latitude": 26.8523667,
+        "longitude": 74.3312471,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DEHRADUN",
+        "code": "DEHD",
+        "latitude": 30.3245454,
+        "longitude": 78.0546516,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DELHIPALAM",
+        "code": "DELH",
+        "latitude": 28.58062,
+        "longitude": 77.0905422,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DEORI",
+        "code": "DEOR",
+        "latitude": 23.3946752,
+        "longitude": 79.0218555,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DEPALPUR",
+        "code": "DEPA",
+        "latitude": 22.8475577,
+        "longitude": 75.538507,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DHAKUAKHANA",
+        "code": "DHAK",
+        "latitude": 27.2028091,
+        "longitude": 94.4402629,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DHARMSHALA",
+        "code": "DHAR",
+        "latitude": 32.2008264,
+        "longitude": 76.3237759,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DHEKIAJULI",
+        "code": "DHEK",
+        "latitude": 26.7198798,
+        "longitude": 92.4797462,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DHEMARKEDA",
+        "code": "DHEM",
+        "latitude": 23.4743294,
+        "longitude": 80.3765738,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DHAR",
+        "code": "DHHR",
+        "latitude": 22.6100184,
+        "longitude": 75.3142509,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DHAMTARI",
+        "code": "DHMT",
+        "latitude": 20.7006473,
+        "longitude": 81.543487,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DHARAMNAGAR",
+        "code": "DHRM",
+        "latitude": 24.3708438,
+        "longitude": 92.1583287,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DUDHITALAI",
+        "code": "DHTL",
+        "latitude": 24.4451735,
+        "longitude": 74.5986315,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DIBRUGARH",
+        "code": "DIBR",
+        "latitude": 27.4851115,
+        "longitude": 94.9108097,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DIGHALBANK",
+        "code": "DIGH",
+        "latitude": 26.3758364,
+        "longitude": 87.8443231,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DIRANG",
+        "code": "DIRA",
+        "latitude": 27.3593819,
+        "longitude": 92.2457538,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DOBHI",
+        "code": "DOBH",
+        "latitude": 29.0646955,
+        "longitude": 75.2140852,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DONKAMUKAM",
+        "code": "DONK",
+        "latitude": 25.9332047,
+        "longitude": 92.7006489,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DOONI",
+        "code": "DOON",
+        "latitude": 25.8861642,
+        "longitude": 75.5961044,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DUDHABERI",
+        "code": "DUDB",
+        "latitude": 25.9606648,
+        "longitude": 71.0450893,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DUDHI",
+        "code": "DUDH",
+        "latitude": 24.2125826,
+        "longitude": 83.2412162,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "DUMARIYA",
+        "code": "DUMA",
+        "latitude": 24.4647649,
+        "longitude": 84.484032,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ETURANAGARAM",
+        "code": "ERGM",
+        "latitude": 18.3255037,
+        "longitude": 80.412186,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ETAWAH",
+        "code": "ETAW",
+        "latitude": 26.7718402,
+        "longitude": 79.0220952,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "FARIDPUR",
+        "code": "FARI",
+        "latitude": 28.1989678,
+        "longitude": 79.5433719,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "FATEHPUR",
+        "code": "FATE",
+        "latitude": 25.9290659,
+        "longitude": 80.8028304,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "FIROZABAD",
+        "code": "FIRO",
+        "latitude": 27.1267953,
+        "longitude": 78.4602773,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "FOTEHPUR",
+        "code": "FOTE",
+        "latitude": 27.0907758,
+        "longitude": 93.9927378,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GANDACHERRA",
+        "code": "GANC",
+        "latitude": 23.5944608,
+        "longitude": 91.8243796,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GANGAPURCITY",
+        "code": "GANG",
+        "latitude": 26.5020842,
+        "longitude": 76.7559609,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GAROTH",
+        "code": "GARO",
+        "latitude": 24.3349538,
+        "longitude": 75.6518701,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GAYA",
+        "code": "GAYA",
+        "latitude": 24.7998708,
+        "longitude": 85.0376177,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GANDAI",
+        "code": "GDAI",
+        "latitude": 21.6533778,
+        "longitude": 81.0930305,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GEEDAM",
+        "code": "GEED",
+        "latitude": 18.9739832,
+        "longitude": 81.404458,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GHARSANA",
+        "code": "GHAR",
+        "latitude": 29.0242365,
+        "longitude": 73.0848031,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GHAZIPUR",
+        "code": "GHAZ",
+        "latitude": 25.5684967,
+        "longitude": 83.5548521,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GHODALEE",
+        "code": "GHDL",
+        "latitude": 22.860573,
+        "longitude": 72.766218,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GHUGHRI",
+        "code": "GHUG",
+        "latitude": 22.6819759,
+        "longitude": 80.6883815,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GOGAMUKH",
+        "code": "GOGA",
+        "latitude": 27.4118813,
+        "longitude": 94.3197333,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GOHNA",
+        "code": "GOHN",
+        "latitude": 29.1287159,
+        "longitude": 76.7204891,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GOLAKGANJ",
+        "code": "GOLA",
+        "latitude": 26.1063068,
+        "longitude": 89.8330082,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GOLAGHAT",
+        "code": "GOLG",
+        "latitude": 26.5272393,
+        "longitude": 93.9812588,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GOPALGANJ",
+        "code": "GOPA",
+        "latitude": 26.4049881,
+        "longitude": 84.3848979,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GORAKHPUR",
+        "code": "GORA",
+        "latitude": 26.7292819,
+        "longitude": 83.3918126,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GORIWALA",
+        "code": "GORI",
+        "latitude": 29.7832125,
+        "longitude": 74.746841,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GOTAN",
+        "code": "GOTA",
+        "latitude": 26.6572903,
+        "longitude": 73.7328775,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GOTEGAON",
+        "code": "GOTE",
+        "latitude": 23.0365108,
+        "longitude": 79.4824583,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GYASPUR",
+        "code": "GSPR",
+        "latitude": 22.968359,
+        "longitude": 72.540497,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GUDA",
+        "code": "GUDA",
+        "latitude": 23.8488834,
+        "longitude": 73.3932032,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GULANA",
+        "code": "GULA",
+        "latitude": 23.4219621,
+        "longitude": 76.4698136,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GURDASPUR",
+        "code": "GURD",
+        "latitude": 31.9072237,
+        "longitude": 75.4394491,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GURGAON",
+        "code": "GURG",
+        "latitude": 28.4504268,
+        "longitude": 77.0283899,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GURUHARSAHAI",
+        "code": "GURU",
+        "latitude": 30.7149094,
+        "longitude": 74.4096989,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GUWAHATI",
+        "code": "GUW3",
+        "latitude": 26.1295298,
+        "longitude": 91.7462055,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GWALIOR",
+        "code": "GWAL",
+        "latitude": 26.1924871,
+        "longitude": 78.2013819,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "GWANAAHA",
+        "code": "GWAN",
+        "latitude": 27.286856,
+        "longitude": 84.5224603,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HADDA",
+        "code": "HADD",
+        "latitude": 27.6394307,
+        "longitude": 72.8840941,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HALDWANI",
+        "code": "HALD",
+        "latitude": 29.2056557,
+        "longitude": 79.5191953,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HALOWANC",
+        "code": "HALO",
+        "latitude": 26.591949,
+        "longitude": 93.4395174,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HAMIRPUR",
+        "code": "HAMI",
+        "latitude": 25.9587251,
+        "longitude": 80.147922,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HANUMANGARH",
+        "code": "HANU",
+        "latitude": 29.6045489,
+        "longitude": 74.276671,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HAPUR",
+        "code": "HAPU",
+        "latitude": 28.7191948,
+        "longitude": 77.744111,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HARAIYYA",
+        "code": "HARA",
+        "latitude": 26.7880276,
+        "longitude": 82.4804448,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HARDOI",
+        "code": "HARD",
+        "latitude": 27.3709771,
+        "longitude": 80.1484447,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HARRAI",
+        "code": "HARR",
+        "latitude": 22.610927,
+        "longitude": 79.2185434,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HATPIPIYA",
+        "code": "HATP",
+        "latitude": 22.7762977,
+        "longitude": 76.3012412,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HAWAI",
+        "code": "HAWA",
+        "latitude": 27.8857203,
+        "longitude": 96.8196136,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HELEM",
+        "code": "HELE",
+        "latitude": 26.8403655,
+        "longitude": 93.4772539,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HISAR",
+        "code": "HISA",
+        "latitude": 29.1339964,
+        "longitude": 75.7077955,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HUSNABAD",
+        "code": "HUSN",
+        "latitude": 18.108697,
+        "longitude": 79.2145558,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HUZURBHOPAL",
+        "code": "HUZU",
+        "latitude": 23.2635292,
+        "longitude": 77.3819132,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "HYDERABAD",
+        "code": "HYDE",
+        "latitude": 17.4020122,
+        "longitude": 78.5531891,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "IMPHAL",
+        "code": "IMPH",
+        "latitude": 24.8111456,
+        "longitude": 93.9123338,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "INDEGARH",
+        "code": "INDE",
+        "latitude": 25.908421,
+        "longitude": 78.5532823,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "INDORE",
+        "code": "INDO",
+        "latitude": 22.708053,
+        "longitude": 75.8546102,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JABALPUR",
+        "code": "JABA",
+        "latitude": 23.1871073,
+        "longitude": 79.9048332,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JABERA",
+        "code": "JABE",
+        "latitude": 23.5517814,
+        "longitude": 79.6833658,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAGDISHPUR",
+        "code": "JAGD",
+        "latitude": 25.4543753,
+        "longitude": 84.3782585,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAIPUR",
+        "code": "JAIP",
+        "latitude": 26.9657725,
+        "longitude": 75.7910728,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAISINDHAR",
+        "code": "JAIS",
+        "latitude": 25.7587997,
+        "longitude": 70.3597859,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JALALABAD",
+        "code": "JALA",
+        "latitude": 27.7234124,
+        "longitude": 79.6528707,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JALORE",
+        "code": "JALO",
+        "latitude": 25.3405654,
+        "longitude": 72.6476375,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JALUKIE",
+        "code": "JALU",
+        "latitude": 25.6533282,
+        "longitude": 93.6649197,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAMAIJUNARDEV",
+        "code": "JAMA",
+        "latitude": 22.1977164,
+        "longitude": 78.5863703,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAMUI",
+        "code": "JAMU",
+        "latitude": 24.9263038,
+        "longitude": 86.2365411,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JANG",
+        "code": "JANG",
+        "latitude": 27.5750645,
+        "longitude": 91.9875117,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JASORABAINA",
+        "code": "JASO",
+        "latitude": 26.7639979,
+        "longitude": 77.4112294,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAUNPUR",
+        "code": "JAUN",
+        "latitude": 25.7270266,
+        "longitude": 82.6966359,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAYNAGAR",
+        "code": "JAYN",
+        "latitude": 26.5959157,
+        "longitude": 86.1360228,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JEERAPUR",
+        "code": "JEER",
+        "latitude": 24.0199378,
+        "longitude": 76.3758508,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAGDALPUR",
+        "code": "JGDP",
+        "latitude": 19.101043,
+        "longitude": 81.9801001,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JHABUA",
+        "code": "JHAB",
+        "latitude": 22.7668048,
+        "longitude": 74.5977609,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JHAJJAR",
+        "code": "JHAJ",
+        "latitude": 28.6349387,
+        "longitude": 76.6415495,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JHANSI",
+        "code": "JHAN",
+        "latitude": 25.4482569,
+        "longitude": 78.5923302,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JHUNJHUNU",
+        "code": "JHUN",
+        "latitude": 28.1092336,
+        "longitude": 75.3873214,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JIND",
+        "code": "JIND",
+        "latitude": 29.3086273,
+        "longitude": 76.3369565,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JIRIGHAT",
+        "code": "JIRI",
+        "latitude": 24.8092268,
+        "longitude": 93.1075966,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JALANDHAR",
+        "code": "JLND",
+        "latitude": 31.4222793,
+        "longitude": 75.7046806,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JANAKPUR",
+        "code": "JNKP",
+        "latitude": 23.7216898,
+        "longitude": 81.7849132,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JODHPUR",
+        "code": "JODH",
+        "latitude": 26.2688822,
+        "longitude": 73.0165402,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JONAI",
+        "code": "JONA",
+        "latitude": 27.8217512,
+        "longitude": 95.229985,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JOSHIMATH",
+        "code": "JOSH",
+        "latitude": 30.5553637,
+        "longitude": 79.5580768,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "JAISINGHNAGAR",
+        "code": "JSNG",
+        "latitude": 23.678367,
+        "longitude": 81.3823188,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KAILARAS",
+        "code": "KAIL",
+        "latitude": 26.3066252,
+        "longitude": 77.6293525,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KAITHAL",
+        "code": "KAIT",
+        "latitude": 29.7840712,
+        "longitude": 76.4040951,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KALPI",
+        "code": "KALP",
+        "latitude": 26.1208649,
+        "longitude": 79.7575709,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KAMALANAGAR",
+        "code": "KAMA",
+        "latitude": 22.6192232,
+        "longitude": 92.6402597,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KAMJONG",
+        "code": "KAMJ",
+        "latitude": 24.8545984,
+        "longitude": 94.5095294,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KANPUR",
+        "code": "KANP",
+        "latitude": 26.4876328,
+        "longitude": 80.2930154,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KARANPURGANGAN",
+        "code": "KARA",
+        "latitude": 29.849725,
+        "longitude": 73.4652333,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KARENA",
+        "code": "KARE",
+        "latitude": 25.449212,
+        "longitude": 78.1424672,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KARNAL",
+        "code": "KARN",
+        "latitude": 29.7068209,
+        "longitude": 77.0082546,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KASHGANJ",
+        "code": "KAS3",
+        "latitude": 27.8660042,
+        "longitude": 78.7231121,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KATANGI",
+        "code": "KATA",
+        "latitude": 21.765317,
+        "longitude": 79.7976039,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KATGHORA",
+        "code": "KATG",
+        "latitude": 22.504124,
+        "longitude": 82.5566028,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KATINNAGAR",
+        "code": "KATI",
+        "latitude": 23.806176,
+        "longitude": 80.3657503,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KAYING",
+        "code": "KAYI",
+        "latitude": 28.4149172,
+        "longitude": 94.6801081,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KACHUGAON",
+        "code": "KCHU",
+        "latitude": 26.5673326,
+        "longitude": 90.0720486,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KEKRI",
+        "code": "KEKR",
+        "latitude": 25.9736431,
+        "longitude": 75.1505013,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHATIMA",
+        "code": "KHA3",
+        "latitude": 28.924765,
+        "longitude": 79.961259,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHAIRAGARH",
+        "code": "KHAI",
+        "latitude": 26.9544666,
+        "longitude": 77.8224755,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHAJUWALA",
+        "code": "KHAJ",
+        "latitude": 28.7042574,
+        "longitude": 72.5813713,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHALWA",
+        "code": "KHAL",
+        "latitude": 21.8078543,
+        "longitude": 76.741548,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHANDELA",
+        "code": "KHAN",
+        "latitude": 25.2243729,
+        "longitude": 76.8463455,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHARIBAD",
+        "code": "KHAR",
+        "latitude": 27.526197,
+        "longitude": 80.7443167,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHAWZAWL",
+        "code": "KHAW",
+        "latitude": 23.5321759,
+        "longitude": 93.1861201,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHINIYA",
+        "code": "KHIN",
+        "latitude": 25.3353828,
+        "longitude": 75.3738008,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHLIEHRIAT",
+        "code": "KHLI",
+        "latitude": 25.3569715,
+        "longitude": 92.3700241,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHAMBHOLAJ",
+        "code": "KHMB",
+        "latitude": 22.569446,
+        "longitude": 73.094788,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHANNA",
+        "code": "KHNN",
+        "latitude": 30.6866662,
+        "longitude": 76.2508471,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHOPOLI",
+        "code": "KHOP",
+        "latitude": 18.8045952,
+        "longitude": 73.3241137,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHATAULI",
+        "code": "KHTL",
+        "latitude": 29.2789675,
+        "longitude": 77.7388551,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHUPA",
+        "code": "KHUP",
+        "latitude": 28.0660672,
+        "longitude": 96.4875667,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KHUSHINAGAR",
+        "code": "KHUS",
+        "latitude": 26.8658541,
+        "longitude": 83.9567233,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KIRNAPUR",
+        "code": "KIRN",
+        "latitude": 21.618206,
+        "longitude": 80.3440578,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KISHANGANJ",
+        "code": "KISH",
+        "latitude": 26.1311786,
+        "longitude": 87.9172871,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KALOLI",
+        "code": "KLLI",
+        "latitude": 22.613078,
+        "longitude": 72.815341,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KANKER",
+        "code": "KNKR",
+        "latitude": 20.2792635,
+        "longitude": 81.4885884,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KODANGAL",
+        "code": "KODN",
+        "latitude": 17.1145898,
+        "longitude": 77.6215063,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KOLORIANG",
+        "code": "KOLO",
+        "latitude": 27.9051315,
+        "longitude": 93.3446754,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KONCH",
+        "code": "KONC",
+        "latitude": 25.9942931,
+        "longitude": 79.1458523,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KONDAGAON",
+        "code": "KOND",
+        "latitude": 19.6044622,
+        "longitude": 81.6746223,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KOTAR",
+        "code": "KOTA",
+        "latitude": 24.7040366,
+        "longitude": 81.0038281,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KARIMNAGAR",
+        "code": "KRMN",
+        "latitude": 18.4427571,
+        "longitude": 79.0939632,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KARTALA",
+        "code": "KRTL",
+        "latitude": 22.3002315,
+        "longitude": 82.9548999,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KESHARGANJ",
+        "code": "KSRG",
+        "latitude": 27.2484856,
+        "longitude": 81.5462283,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KATIHAR",
+        "code": "KTHR",
+        "latitude": 25.5620902,
+        "longitude": 87.5528794,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KATIGORAH",
+        "code": "KTIG",
+        "latitude": 24.8768379,
+        "longitude": 92.575262,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KULGAON",
+        "code": "KULG",
+        "latitude": 19.1670473,
+        "longitude": 73.2754164,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KULHAL",
+        "code": "KULH",
+        "latitude": 30.430611,
+        "longitude": 77.6266426,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KULLU",
+        "code": "KULL",
+        "latitude": 31.8944865,
+        "longitude": 77.1386376,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KUNKURI",
+        "code": "KUNK",
+        "latitude": 22.7522723,
+        "longitude": 83.9622421,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KURNOOL",
+        "code": "KURN",
+        "latitude": 15.8334186,
+        "longitude": 78.0372116,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "KUSMI",
+        "code": "KUSM",
+        "latitude": 23.9776342,
+        "longitude": 81.985096,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LADNU",
+        "code": "LADN",
+        "latitude": 27.6412511,
+        "longitude": 74.4072246,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LAILUNGA",
+        "code": "LAIL",
+        "latitude": 22.3772179,
+        "longitude": 83.581131,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LAKHIMPUR",
+        "code": "LAKH",
+        "latitude": 27.9695523,
+        "longitude": 80.8089519,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LALGANJ MIRZAPUR",
+        "code": "LALG",
+        "latitude": 25.0087164,
+        "longitude": 82.3646118,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LALITPUR",
+        "code": "LALI",
+        "latitude": 24.700656,
+        "longitude": 78.4073346,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LALLEN",
+        "code": "LALL",
+        "latitude": 23.6205451,
+        "longitude": 92.4621693,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LALGANJ PRATAPGARH",
+        "code": "LALP",
+        "latitude": 25.9340823,
+        "longitude": 81.7081533,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LIKABALI",
+        "code": "LIKA",
+        "latitude": 27.6626088,
+        "longitude": 94.6916321,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LILAPORE",
+        "code": "LILA",
+        "latitude": 20.638544,
+        "longitude": 72.930515,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LAKHADON",
+        "code": "LKDN",
+        "latitude": 22.6012856,
+        "longitude": 79.6108137,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LONGDING",
+        "code": "LONG",
+        "latitude": 26.8896425,
+        "longitude": 95.3192702,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LORMI",
+        "code": "LORM",
+        "latitude": 22.272045,
+        "longitude": 81.6869713,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LUCKNOW",
+        "code": "LUCK",
+        "latitude": 26.8603887,
+        "longitude": 81.0119112,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LUDHIANA",
+        "code": "LUDH",
+        "latitude": 30.9074032,
+        "longitude": 75.844254,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "LUMDING",
+        "code": "LUMD",
+        "latitude": 25.7671326,
+        "longitude": 93.1654013,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MACHAREDDY",
+        "code": "MACH",
+        "latitude": 18.3354581,
+        "longitude": 78.5091121,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MADHUBANI",
+        "code": "MADH",
+        "latitude": 25.8052839,
+        "longitude": 84.4794964,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAGARLOD",
+        "code": "MAGA",
+        "latitude": 20.7439501,
+        "longitude": 81.8500645,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHARAJGANJ",
+        "code": "MAHA",
+        "latitude": 27.1418072,
+        "longitude": 83.5379559,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHENDRAGARH",
+        "code": "MAHE",
+        "latitude": 28.2582209,
+        "longitude": 76.1393418,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHOBA",
+        "code": "MAHO",
+        "latitude": 25.2849372,
+        "longitude": 79.8559332,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHWA",
+        "code": "MAHW",
+        "latitude": 27.032029,
+        "longitude": 76.9186411,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAIBANG",
+        "code": "MAIB",
+        "latitude": 25.3007697,
+        "longitude": 93.1328066,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAINPUR",
+        "code": "MAIN",
+        "latitude": 20.2893749,
+        "longitude": 82.2353246,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANASA",
+        "code": "MANA",
+        "latitude": 24.4749077,
+        "longitude": 75.1394165,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANDAL",
+        "code": "MAND",
+        "latitude": 25.4407052,
+        "longitude": 74.5762315,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANGLIVAWAS",
+        "code": "MANG",
+        "latitude": 26.2746016,
+        "longitude": 74.5020688,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANMAO",
+        "code": "MANM",
+        "latitude": 27.2457621,
+        "longitude": 95.9170187,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANSA",
+        "code": "MANS",
+        "latitude": 29.9308138,
+        "longitude": 75.5535447,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANUBAZAR",
+        "code": "MANU",
+        "latitude": 23.0861534,
+        "longitude": 91.6410257,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MARGHERITA",
+        "code": "MARG",
+        "latitude": 27.287878,
+        "longitude": 95.6611865,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MARIYANG",
+        "code": "MARI",
+        "latitude": 28.4913439,
+        "longitude": 95.2118171,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MASHRAKH",
+        "code": "MASH",
+        "latitude": 26.0857994,
+        "longitude": 84.7998571,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MATHURA",
+        "code": "MATH",
+        "latitude": 27.4714914,
+        "longitude": 77.6939253,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAURANIPUR",
+        "code": "MAUR",
+        "latitude": 25.2550816,
+        "longitude": 79.1440772,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MACHI",
+        "code": "MCHI",
+        "latitude": 24.5175592,
+        "longitude": 94.1447884,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MADHEPURA",
+        "code": "MDHE",
+        "latitude": 25.9328747,
+        "longitude": 86.7966199,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MEBO",
+        "code": "MEBO",
+        "latitude": 28.167864,
+        "longitude": 95.4212352,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MEDIPALLI",
+        "code": "MEDI",
+        "latitude": 18.8120301,
+        "longitude": 78.8074361,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MELAGHAR",
+        "code": "MELA",
+        "latitude": 23.5083415,
+        "longitude": 91.3299592,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MOGRI",
+        "code": "MGRI",
+        "latitude": 22.523699,
+        "longitude": 72.935503,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHABUBABAD",
+        "code": "MHAB",
+        "latitude": 17.5997269,
+        "longitude": 79.9999364,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MOHANGARH",
+        "code": "MHGR",
+        "latitude": 24.9848972,
+        "longitude": 78.6776189,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MOHAMMADI",
+        "code": "MHMD",
+        "latitude": 27.9486403,
+        "longitude": 80.2104444,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHASAMUND",
+        "code": "MHND",
+        "latitude": 21.1068,
+        "longitude": 82.0941814,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHADEVPUR",
+        "code": "MHPR",
+        "latitude": 18.7302698,
+        "longitude": 79.9804235,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MIAO",
+        "code": "MIAO",
+        "latitude": 27.4861289,
+        "longitude": 96.2048207,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MIGGING",
+        "code": "MIGG",
+        "latitude": 28.8513809,
+        "longitude": 94.7899991,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MILKIPUR",
+        "code": "MILK",
+        "latitude": 26.6092389,
+        "longitude": 81.9322139,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MIMI",
+        "code": "MIMI",
+        "latitude": 25.706085,
+        "longitude": 94.9034517,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MULUND",
+        "code": "MLND",
+        "latitude": 19.178358,
+        "longitude": 72.939118,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANCHERIAL",
+        "code": "MNCH",
+        "latitude": 18.8829266,
+        "longitude": 79.4472202,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANDI",
+        "code": "MNDI",
+        "latitude": 31.6725112,
+        "longitude": 76.9346413,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANGALDOI",
+        "code": "MNGD",
+        "latitude": 26.4381018,
+        "longitude": 92.0342273,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MUNGER",
+        "code": "MNGE",
+        "latitude": 25.3690167,
+        "longitude": 86.4803947,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANGKOLEMBA",
+        "code": "MNKO",
+        "latitude": 26.5040215,
+        "longitude": 94.4382986,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MANAWAR",
+        "code": "MNWR",
+        "latitude": 22.2069705,
+        "longitude": 75.1061091,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MOGA",
+        "code": "MOGA",
+        "latitude": 30.8430781,
+        "longitude": 75.1783938,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MOHANA",
+        "code": "MOHN",
+        "latitude": 25.9028723,
+        "longitude": 77.7768524,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MOKALSAR",
+        "code": "MOKA",
+        "latitude": 29.0136974,
+        "longitude": 73.8485839,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MOKAMA",
+        "code": "MOKM",
+        "latitude": 25.3887701,
+        "longitude": 85.9032975,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MORIGAON",
+        "code": "MORG",
+        "latitude": 26.247346,
+        "longitude": 92.3395188,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MORI",
+        "code": "MORI",
+        "latitude": 31.0223283,
+        "longitude": 78.0448035,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MAHESHWAR",
+        "code": "MSWR",
+        "latitude": 22.1835606,
+        "longitude": 75.59161,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MUNGAOLI",
+        "code": "MUNG",
+        "latitude": 24.4020748,
+        "longitude": 78.1090598,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MUNSIYARI",
+        "code": "MUNS",
+        "latitude": 30.0624546,
+        "longitude": 80.2407634,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MUZAFFARPUR",
+        "code": "MUZA",
+        "latitude": 26.1449024,
+        "longitude": 85.3662176,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "MYAJLAR",
+        "code": "MYAJ",
+        "latitude": 26.2562247,
+        "longitude": 70.3819922,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NABHA",
+        "code": "NABH",
+        "latitude": 30.3641819,
+        "longitude": 76.133072,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NACHNA",
+        "code": "NACH",
+        "latitude": 27.5045403,
+        "longitude": 71.7311711,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NADOL",
+        "code": "NADO",
+        "latitude": 25.3705442,
+        "longitude": 73.4527108,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAGDA",
+        "code": "NAGD",
+        "latitude": 23.452941,
+        "longitude": 75.4205115,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAGAON",
+        "code": "NAGN",
+        "latitude": 26.3554579,
+        "longitude": 92.637404,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAHAN",
+        "code": "NAHA",
+        "latitude": 30.5426137,
+        "longitude": 77.2898219,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAINPUR",
+        "code": "NAIN",
+        "latitude": 22.43358,
+        "longitude": 80.1071254,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NALBARI",
+        "code": "NALB",
+        "latitude": 26.4365763,
+        "longitude": 91.4449546,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAMDONG",
+        "code": "NAMD",
+        "latitude": 25.6560288,
+        "longitude": 92.3156057,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAMSAI",
+        "code": "NAMS",
+        "latitude": 27.6670803,
+        "longitude": 95.8684129,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NANPARA",
+        "code": "NANP",
+        "latitude": 27.8503329,
+        "longitude": 81.512646,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARAYANGARH",
+        "code": "NARA",
+        "latitude": 30.4830199,
+        "longitude": 77.1284709,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARENDRANAGAR",
+        "code": "NARE",
+        "latitude": 30.1789342,
+        "longitude": 78.299352,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARKETPALLY",
+        "code": "NARK",
+        "latitude": 17.20755,
+        "longitude": 79.1883658,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARSINGHGARH",
+        "code": "NARS",
+        "latitude": 23.7037649,
+        "longitude": 77.1043289,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NATHDWARA",
+        "code": "NATH",
+        "latitude": 24.9195476,
+        "longitude": 73.8139922,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAUGARH",
+        "code": "NAUG",
+        "latitude": 27.2795778,
+        "longitude": 83.0836505,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAWADA",
+        "code": "NAWA",
+        "latitude": 24.9116134,
+        "longitude": 85.5352502,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAWGOAN",
+        "code": "NAWG",
+        "latitude": 27.6495324,
+        "longitude": 76.8689632,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NEEMKATHANA",
+        "code": "NEEM",
+        "latitude": 27.7391721,
+        "longitude": 75.793426,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NEKKONDA",
+        "code": "NEKK",
+        "latitude": 17.7998951,
+        "longitude": 79.8064082,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAGARKURNOOL",
+        "code": "NGRK",
+        "latitude": 16.4756177,
+        "longitude": 78.3340177,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIDAMANOOR",
+        "code": "NIDA",
+        "latitude": 16.822086,
+        "longitude": 79.3680446,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIGHASAN",
+        "code": "NIGH",
+        "latitude": 28.2385344,
+        "longitude": 80.8612728,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIMA",
+        "code": "NIMA",
+        "latitude": 28.46774,
+        "longitude": 75.4787413,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIWALI",
+        "code": "NIWA",
+        "latitude": 21.6770554,
+        "longitude": 74.9125513,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIZAMSAGAR",
+        "code": "NIZA",
+        "latitude": 18.2264708,
+        "longitude": 77.9324538,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIZAMABAD",
+        "code": "NIZM",
+        "latitude": 18.6940366,
+        "longitude": 78.045184,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAJIBABAD",
+        "code": "NJBD",
+        "latitude": 29.6082396,
+        "longitude": 78.3395249,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NOGPA",
+        "code": "NOGP",
+        "latitude": 23.891078,
+        "longitude": 93.2121493,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NOKLAK",
+        "code": "NOKL",
+        "latitude": 26.1901816,
+        "longitude": 95.0146901,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NONGSTOIN",
+        "code": "NONG",
+        "latitude": 25.5259492,
+        "longitude": 91.2632419,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NONGPOH",
+        "code": "NONP",
+        "latitude": 25.9159511,
+        "longitude": 91.8767001,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NOOTHANKAL",
+        "code": "NOOT",
+        "latitude": 17.3313146,
+        "longitude": 79.6964265,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NOWROZABAD",
+        "code": "NOWR",
+        "latitude": 23.3654965,
+        "longitude": 80.9932382,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARAYANPURCG",
+        "code": "NPCG",
+        "latitude": 19.7201542,
+        "longitude": 81.2457601,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARAYANPUR",
+        "code": "NRP3",
+        "latitude": 27.5267333,
+        "longitude": 76.3273266,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARANPURA LAT",
+        "code": "NRPR",
+        "latitude": 22.76318,
+        "longitude": 72.867634,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NARAYANPET",
+        "code": "NRYP",
+        "latitude": 16.7398261,
+        "longitude": 77.5058349,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NASRULLAGANJ",
+        "code": "NSRG",
+        "latitude": 22.6838457,
+        "longitude": 77.2711458,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NEW TEHRI",
+        "code": "NTHR",
+        "latitude": 30.378304,
+        "longitude": 78.4375524,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NAUGACHIA",
+        "code": "NUGH",
+        "latitude": 25.3801682,
+        "longitude": 87.1067773,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NUH",
+        "code": "NUH9",
+        "latitude": 28.1117373,
+        "longitude": 77.0275681,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NURPUR",
+        "code": "NURP",
+        "latitude": 32.2926093,
+        "longitude": 75.8911828,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIWAI",
+        "code": "NWAI",
+        "latitude": 26.3695104,
+        "longitude": 75.8922699,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "NIWAS",
+        "code": "NWAS",
+        "latitude": 23.0452403,
+        "longitude": 80.440411,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ONGOLE",
+        "code": "ONGO",
+        "latitude": 15.5017079,
+        "longitude": 80.0521148,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "OSIAN",
+        "code": "OSIA",
+        "latitude": 26.7315339,
+        "longitude": 72.9008994,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PACHPADRA",
+        "code": "PACH",
+        "latitude": 25.8373433,
+        "longitude": 72.2557325,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PALIN",
+        "code": "PALI",
+        "latitude": 27.6972409,
+        "longitude": 93.6330575,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PALAMPUR",
+        "code": "PALM",
+        "latitude": 32.1029024,
+        "longitude": 76.5507653,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PALWAL",
+        "code": "PALW",
+        "latitude": 28.1082203,
+        "longitude": 77.3296039,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PAMBI",
+        "code": "PAMB",
+        "latitude": 19.1938961,
+        "longitude": 78.6324145,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PANCHORI",
+        "code": "PANC",
+        "latitude": 27.1080099,
+        "longitude": 73.232697,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PANDHANA",
+        "code": "PAND",
+        "latitude": 21.6984106,
+        "longitude": 76.2206448,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PANGIN",
+        "code": "PANG",
+        "latitude": 28.2163528,
+        "longitude": 94.995537,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PANIPAT",
+        "code": "PANI",
+        "latitude": 29.4043571,
+        "longitude": 76.9684471,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PARASPUR",
+        "code": "PARA",
+        "latitude": 27.03537,
+        "longitude": 81.7868571,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PATERA",
+        "code": "PATE",
+        "latitude": 23.9839419,
+        "longitude": 79.6844988,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PATNA",
+        "code": "PATN",
+        "latitude": 25.5940257,
+        "longitude": 85.0797842,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PACHALA",
+        "code": "PCHL",
+        "latitude": 25.9569754,
+        "longitude": 76.2217275,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PENDRAROAD",
+        "code": "PEND",
+        "latitude": 22.7498435,
+        "longitude": 81.9101365,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHALUSUND",
+        "code": "PHAL",
+        "latitude": 26.404064,
+        "longitude": 71.9246424,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHERZAWL",
+        "code": "PHER",
+        "latitude": 24.2616679,
+        "longitude": 93.1839668,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHALODI",
+        "code": "PHLD",
+        "latitude": 27.1231277,
+        "longitude": 72.3754376,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHULONI",
+        "code": "PHLO",
+        "latitude": 26.1690743,
+        "longitude": 93.1375266,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHEENA",
+        "code": "PHNA",
+        "latitude": 29.0782123,
+        "longitude": 78.3495999,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHOMCHING",
+        "code": "PHOM",
+        "latitude": 26.6884429,
+        "longitude": 95.1824174,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHOOLPUR",
+        "code": "PHOO",
+        "latitude": 25.546118,
+        "longitude": 82.0799571,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHULBARI",
+        "code": "PHUB",
+        "latitude": 25.8773341,
+        "longitude": 90.0302825,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHULERA",
+        "code": "PHUL",
+        "latitude": 26.8726704,
+        "longitude": 75.264867,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PHULPARAS",
+        "code": "PHUP",
+        "latitude": 26.3604622,
+        "longitude": 86.4911714,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PITHORAGARH",
+        "code": "PITH",
+        "latitude": 29.5891163,
+        "longitude": 80.2082625,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PAKHANJUR",
+        "code": "PKHN",
+        "latitude": 20.0392764,
+        "longitude": 80.6269622,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PALEJ",
+        "code": "PLEJ",
+        "latitude": 21.92131,
+        "longitude": 73.065542,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PANDHAPUR",
+        "code": "PNDH",
+        "latitude": 17.6721928,
+        "longitude": 75.3207074,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PENTAVELLY",
+        "code": "PNTV",
+        "latitude": 16.0701297,
+        "longitude": 78.2559208,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "POHARI",
+        "code": "POHA",
+        "latitude": 25.5444139,
+        "longitude": 77.3684951,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "POKHRAN",
+        "code": "POKH",
+        "latitude": 26.9034245,
+        "longitude": 71.90806,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "POORANPUR",
+        "code": "POOR",
+        "latitude": 28.5093817,
+        "longitude": 80.1462051,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PORSA",
+        "code": "PORS",
+        "latitude": 26.6807897,
+        "longitude": 78.3570321,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PRABHATPATTAN",
+        "code": "PRAB",
+        "latitude": 21.6511313,
+        "longitude": 78.2656168,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PUPRI",
+        "code": "PUPR",
+        "latitude": 26.463648,
+        "longitude": 85.6999464,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAHATGARH",
+        "code": "RAHA",
+        "latitude": 23.7906847,
+        "longitude": 78.3996743,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAIPUR",
+        "code": "RAI3",
+        "latitude": 21.2491398,
+        "longitude": 81.6076202,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAIGARH",
+        "code": "RAIG",
+        "latitude": 21.8860481,
+        "longitude": 83.4093793,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAJAPUR",
+        "code": "RAJA",
+        "latitude": 25.3792782,
+        "longitude": 81.1331147,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAJGHAT",
+        "code": "RAJG",
+        "latitude": 24.5304567,
+        "longitude": 92.8227623,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAJNANDGAON",
+        "code": "RAJN",
+        "latitude": 21.1001905,
+        "longitude": 81.0327309,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAJPURA",
+        "code": "RAJP",
+        "latitude": 30.4794006,
+        "longitude": 76.5872702,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAMGANIMANDI",
+        "code": "RAMG",
+        "latitude": 24.7763668,
+        "longitude": 76.0008403,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAMKRISHNA",
+        "code": "RAMK",
+        "latitude": 24.5700211,
+        "longitude": 92.4655006,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAMOL",
+        "code": "RAML",
+        "latitude": 22.97503,
+        "longitude": 72.653859,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAMPUR MANIHARAN",
+        "code": "RAMP",
+        "latitude": 29.813686,
+        "longitude": 77.4561263,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RANIWAR",
+        "code": "RANI",
+        "latitude": 24.7770803,
+        "longitude": 72.2830082,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RANIKOR",
+        "code": "RANK",
+        "latitude": 25.2312896,
+        "longitude": 91.2305237,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RANNOD",
+        "code": "RANN",
+        "latitude": 25.0646286,
+        "longitude": 77.8699617,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RASRA",
+        "code": "RASR",
+        "latitude": 25.8681416,
+        "longitude": 83.8616439,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RATASAR",
+        "code": "RATA",
+        "latitude": 25.5027422,
+        "longitude": 70.8721231,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RATH",
+        "code": "RATH",
+        "latitude": 25.5970388,
+        "longitude": 79.5767076,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RATLAM",
+        "code": "RATL",
+        "latitude": 23.3257543,
+        "longitude": 75.0550549,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RATNIFARIDPUR",
+        "code": "RATN",
+        "latitude": 25.2174104,
+        "longitude": 84.8359286,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAWATSAR",
+        "code": "RAWA",
+        "latitude": 29.2707785,
+        "longitude": 74.4103868,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAXAUL",
+        "code": "RAXA",
+        "latitude": 26.9816832,
+        "longitude": 84.8438545,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "REGONDA",
+        "code": "REGO",
+        "latitude": 18.2490507,
+        "longitude": 79.7705892,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RESUBELPARA",
+        "code": "RESU",
+        "latitude": 25.8955414,
+        "longitude": 90.6063379,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "REWARI",
+        "code": "REWA",
+        "latitude": 28.2153039,
+        "longitude": 76.6193482,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAGHUNATHPALLY",
+        "code": "RGNP",
+        "latitude": 17.7712116,
+        "longitude": 79.2715911,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAJASAR",
+        "code": "RJSR",
+        "latitude": 28.6343574,
+        "longitude": 74.2241316,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAJAPURTG",
+        "code": "RJTG",
+        "latitude": 16.8636127,
+        "longitude": 78.1625863,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAM NAGAR",
+        "code": "RMNG",
+        "latitude": 29.3933527,
+        "longitude": 79.1160657,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAMPURNAIKAN",
+        "code": "RMNK",
+        "latitude": 24.3420628,
+        "longitude": 81.4649332,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RAMPUR",
+        "code": "RMPR",
+        "latitude": 31.4447105,
+        "longitude": 77.6419905,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ROBERTSGANJ",
+        "code": "ROBT",
+        "latitude": 24.6856983,
+        "longitude": 83.0724006,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ROHAT",
+        "code": "ROHA",
+        "latitude": 25.9620902,
+        "longitude": 73.141634,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ROING",
+        "code": "ROIN",
+        "latitude": 28.143644,
+        "longitude": 95.8444819,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ROORKEE",
+        "code": "ROO3",
+        "latitude": 29.8669904,
+        "longitude": 77.8831235,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RATANGARH",
+        "code": "RTNG",
+        "latitude": 28.0682698,
+        "longitude": 74.6220749,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RATANPUR",
+        "code": "RTPR",
+        "latitude": 22.735288,
+        "longitude": 72.712208,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RUDRA PRAYAG",
+        "code": "RUDR",
+        "latitude": 30.3040829,
+        "longitude": 79.0089111,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RUPA_AR",
+        "code": "RUP9",
+        "latitude": 27.1922129,
+        "longitude": 92.398229,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "RUPAHELIKALAN",
+        "code": "RUPA",
+        "latitude": 25.7933073,
+        "longitude": 74.6408538,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SADHANA",
+        "code": "SADH",
+        "latitude": 27.4809271,
+        "longitude": 70.6943522,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SADOLAI",
+        "code": "SADO",
+        "latitude": 28.6119611,
+        "longitude": 73.2667881,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SAGRI",
+        "code": "SAGR",
+        "latitude": 26.1461832,
+        "longitude": 83.3147234,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SAGWARA",
+        "code": "SAGW",
+        "latitude": 23.6691997,
+        "longitude": 74.0220312,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SALEMPUR",
+        "code": "SALE",
+        "latitude": 26.2993681,
+        "longitude": 83.922431,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SALUMBER",
+        "code": "SALU",
+        "latitude": 24.134146,
+        "longitude": 74.040194,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SAMASTIPUR",
+        "code": "SAMA",
+        "latitude": 25.8635338,
+        "longitude": 85.7756227,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SANCHORE",
+        "code": "SANC",
+        "latitude": 24.7778591,
+        "longitude": 71.792821,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SANDILA",
+        "code": "SAND",
+        "latitude": 27.0666537,
+        "longitude": 80.4968655,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SANGAU",
+        "code": "SANG",
+        "latitude": 22.7366595,
+        "longitude": 93.048314,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SANIS",
+        "code": "SANI",
+        "latitude": 26.2042569,
+        "longitude": 94.1958654,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SARANGPUR",
+        "code": "SARN",
+        "latitude": 19.2122732,
+        "longitude": 78.2537634,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SARUPATHAR",
+        "code": "SARU",
+        "latitude": 26.1921303,
+        "longitude": 93.8689475,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SASARAM",
+        "code": "SASA",
+        "latitude": 24.9479422,
+        "longitude": 83.979143,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SATWAS",
+        "code": "SAT3",
+        "latitude": 22.5361113,
+        "longitude": 76.6881881,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SEIJOSA",
+        "code": "SEIJ",
+        "latitude": 26.9347716,
+        "longitude": 92.9872667,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SENAPATI",
+        "code": "SENA",
+        "latitude": 25.2699769,
+        "longitude": 94.0209229,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SEONINAGAR",
+        "code": "SEON",
+        "latitude": 22.0944379,
+        "longitude": 79.5474127,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SEPPA",
+        "code": "SEPA",
+        "latitude": 27.3647209,
+        "longitude": 93.0404696,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SERCHHIP",
+        "code": "SERC",
+        "latitude": 23.3265058,
+        "longitude": 92.8548659,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SEORINARAYAN",
+        "code": "SERN",
+        "latitude": 21.7187082,
+        "longitude": 82.5962344,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHAHBAD",
+        "code": "SHAH",
+        "latitude": 30.1735168,
+        "longitude": 76.8606712,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHANKARGARH",
+        "code": "SHAN",
+        "latitude": 23.3019795,
+        "longitude": 83.6059427,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHILLONG",
+        "code": "SHIL",
+        "latitude": 25.5657641,
+        "longitude": 91.8847434,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHIMLA",
+        "code": "SHIM",
+        "latitude": 31.1180868,
+        "longitude": 77.2177524,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHANTINAGAR",
+        "code": "SHNT",
+        "latitude": 17.2369686,
+        "longitude": 80.1463509,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHAHPUR",
+        "code": "SHPR",
+        "latitude": 22.1907395,
+        "longitude": 77.9030822,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHRIVIJAYNAGAR",
+        "code": "SHRI",
+        "latitude": 29.2386168,
+        "longitude": 73.5182328,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "PALI SHIRDHON",
+        "code": "SHRN",
+        "latitude": 19.144559,
+        "longitude": 73.107216,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SIHAWAL",
+        "code": "SIHA",
+        "latitude": 24.5609411,
+        "longitude": 82.2443489,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SIKAR",
+        "code": "SIKA",
+        "latitude": 27.5965056,
+        "longitude": 75.1903373,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SILWANI",
+        "code": "SILW",
+        "latitude": 23.3037428,
+        "longitude": 78.4350432,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SINDHARI",
+        "code": "SIND",
+        "latitude": 25.5647917,
+        "longitude": 71.9294892,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SINGOLI",
+        "code": "SING",
+        "latitude": 24.9673086,
+        "longitude": 75.2924878,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SINGHAT",
+        "code": "SINT",
+        "latitude": 24.144574,
+        "longitude": 93.5923545,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SIRALI",
+        "code": "SIRA",
+        "latitude": 22.1465367,
+        "longitude": 77.063766,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SIROHI",
+        "code": "SIRO",
+        "latitude": 24.8998217,
+        "longitude": 72.8340224,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SIRSA",
+        "code": "SIRS",
+        "latitude": 29.5490693,
+        "longitude": 75.0489046,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SILVASA",
+        "code": "SLVS",
+        "latitude": 20.254321,
+        "longitude": 73.013162,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SOLAN",
+        "code": "SOLA",
+        "latitude": 30.9189703,
+        "longitude": 77.0880891,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SOUTHBUNGTLANG",
+        "code": "SOUB",
+        "latitude": 22.3502266,
+        "longitude": 92.7590163,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SOUTHKHAWBUNG",
+        "code": "SOUT",
+        "latitude": 23.1643331,
+        "longitude": 93.2192067,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SULTANPUTRJ",
+        "code": "SPRJ",
+        "latitude": 25.2819729,
+        "longitude": 76.1812793,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHIRDI",
+        "code": "SRDI",
+        "latitude": 19.7031367,
+        "longitude": 74.4854693,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SRIDUNGARGARH",
+        "code": "SRID",
+        "latitude": 28.0867011,
+        "longitude": 74.0118701,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SURAJPUR",
+        "code": "SRJP",
+        "latitude": 23.2126847,
+        "longitude": 82.8715789,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SINGRAULINAGAR",
+        "code": "SRNG",
+        "latitude": 24.0767355,
+        "longitude": 82.6074273,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SIRONJ",
+        "code": "SRNJ",
+        "latitude": 24.0962614,
+        "longitude": 77.6769546,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SHRIPORE TIMBI",
+        "code": "SRPR",
+        "latitude": 22.297971,
+        "longitude": 73.27557,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SULTANPURMP",
+        "code": "STMP",
+        "latitude": 23.1244666,
+        "longitude": 77.924929,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SITAPUR",
+        "code": "STPR",
+        "latitude": 22.7887247,
+        "longitude": 83.4917394,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SATPULI",
+        "code": "STPU",
+        "latitude": 29.9238826,
+        "longitude": 78.7099967,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SUJANPUR",
+        "code": "SUJA",
+        "latitude": 31.8624562,
+        "longitude": 76.4867823,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SULTANPUR",
+        "code": "SULT",
+        "latitude": 26.2634221,
+        "longitude": 82.0707154,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SUNAM",
+        "code": "SUNA",
+        "latitude": 30.1395747,
+        "longitude": 75.8075697,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "SUNDERNAGAR",
+        "code": "SUND",
+        "latitude": 31.5114482,
+        "longitude": 76.8876305,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TALWARA",
+        "code": "TALW",
+        "latitude": 31.9430536,
+        "longitude": 75.8894374,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TAMENGLONG",
+        "code": "TAME",
+        "latitude": 24.9991417,
+        "longitude": 93.4784193,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TAMSI",
+        "code": "TAMS",
+        "latitude": 19.6871781,
+        "longitude": 78.4222603,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TARANAGAR",
+        "code": "TARA",
+        "latitude": 28.6588227,
+        "longitude": 75.0356332,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TARNTARAN",
+        "code": "TARN",
+        "latitude": 31.286588,
+        "longitude": 74.8521248,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TENING",
+        "code": "TENI",
+        "latitude": 25.3485295,
+        "longitude": 93.5972028,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TEOTHAR",
+        "code": "TEOT",
+        "latitude": 24.9869662,
+        "longitude": 81.6517081,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TEZPUR",
+        "code": "TEZP",
+        "latitude": 26.621862,
+        "longitude": 92.803206,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TEZU",
+        "code": "TEZU",
+        "latitude": 27.9222152,
+        "longitude": 96.1670242,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "THAKURGANJ",
+        "code": "THAK",
+        "latitude": 26.4256729,
+        "longitude": 88.1209258,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "THOGUTA",
+        "code": "THOG",
+        "latitude": 18.0122923,
+        "longitude": 78.7161547,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TINSUKIA",
+        "code": "TINS",
+        "latitude": 27.4849202,
+        "longitude": 95.3483122,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TALASARI",
+        "code": "TLSR",
+        "latitude": 20.123873,
+        "longitude": 72.918734,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TARAPUR",
+        "code": "TRPR",
+        "latitude": 25.0968608,
+        "longitude": 86.6696002,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TUIPANG",
+        "code": "TUIP",
+        "latitude": 22.317481,
+        "longitude": 93.0244499,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "TUTING",
+        "code": "TUTI",
+        "latitude": 28.993298,
+        "longitude": 94.8922787,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "UDALGURI",
+        "code": "UDAL",
+        "latitude": 26.7332619,
+        "longitude": 92.0930106,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "UJJAIN",
+        "code": "UJJA",
+        "latitude": 23.1661524,
+        "longitude": 75.8124878,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "UMBERGAON",
+        "code": "UMBR",
+        "latitude": 20.198905,
+        "longitude": 72.823558,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "UMRONGSO",
+        "code": "UMRO",
+        "latitude": 25.5049052,
+        "longitude": 92.7335012,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "UNCHERA",
+        "code": "UNCH",
+        "latitude": 24.3662903,
+        "longitude": 80.7771663,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VALLABHNAGAR",
+        "code": "VALL",
+        "latitude": 24.6797144,
+        "longitude": 74.0026,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VARANASI",
+        "code": "VARA",
+        "latitude": 25.3222966,
+        "longitude": 82.9930749,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VAGHECH SARBHON",
+        "code": "VGSR",
+        "latitude": 21.01495,
+        "longitude": 73.036853,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VIDISHA",
+        "code": "VIDI",
+        "latitude": 23.5112793,
+        "longitude": 77.7954071,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VIKARABADH",
+        "code": "VIKR",
+        "latitude": 17.3352783,
+        "longitude": 77.8989047,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VISMA",
+        "code": "VISM",
+        "latitude": 24.913161,
+        "longitude": 73.4042926,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VILAYAT",
+        "code": "VLYT",
+        "latitude": 21.762441,
+        "longitude": 72.880004,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "VARANGAV",
+        "code": "VRGB",
+        "latitude": 21.0042391,
+        "longitude": 75.8998868,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "BARMADI",
+        "code": "VRMD",
+        "latitude": 22.051614,
+        "longitude": 73.167003,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "WALONG",
+        "code": "WALO",
+        "latitude": 28.1311803,
+        "longitude": 97.0164083,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "WADRUPNAGAR",
+        "code": "WDRN",
+        "latitude": 23.7558674,
+        "longitude": 83.2088211,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "WESTBUNGHMUM",
+        "code": "WEST",
+        "latitude": 23.1828417,
+        "longitude": 92.4855309,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "WILLIAMNAGAR",
+        "code": "WILL",
+        "latitude": 25.5089339,
+        "longitude": 90.6118903,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "YADAGIRIGUTTA",
+        "code": "YADA",
+        "latitude": 17.595385,
+        "longitude": 78.9523418,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "YAMUNANAGAR",
+        "code": "YAMU",
+        "latitude": 30.1474639,
+        "longitude": 77.2888099,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "YINGKIONG",
+        "code": "YING",
+        "latitude": 28.632859,
+        "longitude": 95.0268449,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "YUPIA",
+        "code": "YUPI",
+        "latitude": 27.145456,
+        "longitude": 93.7211046,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    },
+    {
+        "station": "ZIRO",
+        "code": "ZIRO",
+        "latitude": 27.5384079,
+        "longitude": 93.8138432,
+        "height": null,
+        "source": "http://103.205.244.106/Map/SensorMap.aspx"
+    }
+]

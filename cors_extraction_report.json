@@ -1,0 +1,15 @@
+{
+    "source": "http://103.205.244.106/Map/SensorMap.aspx",
+    "total_stations": 581,
+    "network_statistics": {
+        "json_responses": 1,
+        "stations_from_json": 581
+    },
+    "diagnostics": [
+        "No popup detected for ABOHAR",
+        "No popup detected for AGARTALA",
+        "No popup detected for AIZAWL",
+        "No popup detected for AJAYGARH",
+        "No popup detected for AKBARPUR"
+    ]
+}
