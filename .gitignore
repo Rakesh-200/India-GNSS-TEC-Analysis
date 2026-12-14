@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials
+.env
+.netrc
+_netrc
+*.pem
+*.key
+
+# Raw GNSS observations
+*.rnx
+*.crx
+*.gz
+*.Z
+
+# Temporary data
+data/
+logs/
+*.csv
+*.tmp
+
+# Generated results
+maps/
+CORS Stations/IGS_India_STEC_*.json
+
+# Backups
+*_backup.py
+*.bak
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
