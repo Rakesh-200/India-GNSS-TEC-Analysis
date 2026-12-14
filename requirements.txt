@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scipy
+pyproj
+shapely
+cartopy
+requests
+georinex
+hatanaka
+tqdm
+playwright
